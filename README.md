@@ -1,6 +1,6 @@
 # DAChat — Online Chat Application
 
-> Built during DataArt Agentic Hackathon 2026. Code written by AI agent (Claude).
+> Built during the DataArt Agentic Hackathon 2026 using an AI-assisted development workflow. Claude was used for requirements decomposition, solution design and implementation planning, while Claude Code handled implementation, iterative testing and refinement under human direction.
 
 ## Features
 
